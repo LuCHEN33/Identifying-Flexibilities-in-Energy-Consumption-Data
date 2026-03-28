@@ -1,0 +1,24 @@
+# Original datasets (private & large)
+metering_data_last_year.csv
+metering_point_translation.csv
+members_include_with_storage*.csv
+Dataset 1_EV charging reports.csv
+
+# Large intermediate files
+*.parquet
+*.npy
+
+# Output folders
+clean_ev_event/
+ev_event/
+final_ev_event/
+final_ev_event_1/
+final_ev_event_2/
+validated_ev_event/
+heatpump_detection_final/
+heatpump_detection_outputs/
+heatpump_detection_Austria_output/
+preprocessing_outputs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
